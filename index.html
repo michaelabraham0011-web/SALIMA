@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love, Salii 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Pacifico&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Floating Background Elements -->
+    <div id="sakura-container"></div>
+
+    <!-- Music (Optional, user didn't ask but fits the vibe, will leave commented out for now) -->
+    <!-- <audio id="bg-music" loop>
+        <source src="ghibli_theme.mp3" type="audio/mpeg">
+    </audio> -->
+
+    <!-- Welcome Section -->
+    <section id="welcome">
+        <div class="hero-content">
+            <h1 class="fade-in-up">Welcome, My Love Salii 💕</h1>
+            <p class="fade-in-up delay-1">Thank you for being in my life forever.</p>
+            <div class="scroll-indicator fade-in-up delay-2">
+                <span>🎁</span>
+                <p>Scroll for a surprise</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gift Boxes Section -->
+    <section id="gift-section">
+        <h2 class="section-title">A Few Surprises for You...</h2>
+        <div class="gift-grid">
+            <!-- Box 1 -->
+            <div class="gift-box-container" onclick="openGift(1)">
+                <div class="gift-box closed" id="box-1">
+                    <div class="lid"></div>
+                    <div class="box-body"></div>
+                    <div class="ribbon"></div>
+                </div>
+                <div class="gift-content hidden" id="content-1">
+                    <img src="couple1.png" alt="Us Together">
+                    <p>You are my forever 💗</p>
+                </div>
+            </div>
+
+            <!-- Box 2 -->
+            <div class="gift-box-container" onclick="openGift(2)">
+                <div class="gift-box closed" id="box-2">
+                    <div class="lid"></div>
+                    <div class="box-body"></div>
+                    <div class="ribbon"></div>
+                </div>
+                <div class="gift-content hidden" id="content-2">
+                    <img src="couple2.png" alt="Walking Hand in Hand">
+                    <p>Every step with you is magic ✨</p>
+                </div>
+            </div>
+
+            <!-- Box 3 -->
+            <div class="gift-box-container" onclick="openGift(3)">
+                <div class="gift-box closed" id="box-3">
+                    <div class="lid"></div>
+                    <div class="box-body"></div>
+                    <div class="ribbon"></div>
+                </div>
+                <div class="gift-content hidden" id="content-3">
+                    <img src="couple3.png" alt="Stargazing">
+                    <p>My heart chose you, Salii 🌙</p>
+                </div>
+            </div>
+        </div>
+        <div class="gift-grid" style="margin-top: 20px;">
+            <!-- Box 4 -->
+            <div class="gift-box-container" onclick="openGift(4)">
+                <div class="gift-box closed" id="box-4">
+                    <div class="lid"></div>
+                    <div class="box-body"></div>
+                    <div class="ribbon"></div>
+                </div>
+                <div class="gift-content hidden" id="content-4">
+                    <img src="couple4.png" alt="Cooking Love">
+                    <p>Cooking up a lifetime of love 🧁</p>
+                </div>
+            </div>
+
+            <!-- Box 5 -->
+            <div class="gift-box-container" onclick="openGift(5)">
+                <div class="gift-box closed" id="box-5">
+                    <div class="lid"></div>
+                    <div class="box-body"></div>
+                    <div class="ribbon"></div>
+                </div>
+                <div class="gift-content hidden" id="content-5">
+                    <img src="couple5.png" alt="Rainy Day">
+                    <p>I'll always be your shelter ☔</p>
+                </div>
+            </div>
+
+            <!-- Box 6 -->
+            <div class="gift-box-container" onclick="openGift(6)">
+                <div class="gift-box closed" id="box-6">
+                    <div class="lid"></div>
+                    <div class="box-body"></div>
+                    <div class="ribbon"></div>
+                </div>
+                <div class="gift-content hidden" id="content-6">
+                    <img src="couple6.png" alt="Dancing">
+                    <p>May I have this dance forever? 💃</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Cards Section -->
+    <section id="love-cards">
+        <h2 class="section-title">My Heart Says...</h2>
+        <div class="cards-grid">
+            <div class="love-card">
+                <div class="card-inner">
+                    <h3>I Love You, Salii</h3>
+                    <p>More than words can ever say.</p>
+                </div>
+            </div>
+            <div class="love-card">
+                <div class="card-inner">
+                    <h3>You are my happiness</h3>
+                    <p>My smile starts with you.</p>
+                </div>
+            </div>
+            <div class="love-card">
+                <div class="card-inner">
+                    <h3>Forever with you 💞</h3>
+                    <p>Through every season of life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Quotes Section -->
+    <section id="quotes">
+        <div class="quote-container">
+            <blockquote>"With you, every moment feels like a beautiful anime scene."</blockquote>
+            <blockquote>"My heart chose you, Salii."</blockquote>
+            <blockquote>"You are my forever."</blockquote>
+        </div>
+    </section>
+
+    <!-- Love Letter Section -->
+    <section id="letter-section">
+        <div class="letter-container">
+            <h2>To My Dearest Salii...</h2>
+            <p>
+                Every day with you feels like a page out of a beautiful storybook.
+                You bring magic to the mundane and warmth to the coldest days.
+                I promise to cherish you, support you, and love you through every season of our lives.
+                <br><br>
+                You are my heart, my soul, and my forever.
+            </p>
+            <p class="signature">- Always Yours</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2 class="section-title">Beautiful Moments 🌙</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="couple1.png" alt="Love"></div>
+            <div class="gallery-item"><img src="couple2.png" alt="Love"></div>
+            <div class="gallery-item"><img src="couple3.png" alt="Love"></div>
+            <div class="gallery-item"><img src="couple4.png" alt="Love"></div>
+            <div class="gallery-item"><img src="couple5.png" alt="Love"></div>
+            <div class="gallery-item"><img src="couple6.png" alt="Love"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made with all my heart for Salii ❤️</p>
+    </footer>
+
+    <!-- Modal for Gift Content -->
+    <div id="gift-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div id="modal-body-content"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
